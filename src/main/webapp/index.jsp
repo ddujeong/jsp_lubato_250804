@@ -1,0 +1,211 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>클래식 기타 커뮤니티</title>
+    <link rel="stylesheet" type="text/css" href="css/header.css">
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+    <link rel="stylesheet" type="text/css" href="css/footer.css">
+    <link rel="stylesheet" type="text/css" href="css/common.css">
+</head>
+<body>
+	<%
+		String sessionId = (String)session.getAttribute("memberId");
+		// 로그인 성공하여 본 페이지를 방문하면 sessionId값은 로그인 한 아이디가 저장
+		// 비로그인 상태에서 본 페이지를 방문하면 sessionId 값은 null
+	%>
+
+    <div id="wrap">
+        <header>
+            <a href="index.jsp"><img id="logo" src="images/logo.png" alt=""></a>
+            <nav id=top_menu>
+                 HOME | 
+                 <%if(sessionId == null){ %>
+               	 LOGIN	 
+                 <% } else {%>
+                 LOGOUT
+                 <% } %>
+                  | 
+                  <%if(sessionId == null){ %>
+                  JOIN 
+                   <% } else {%>
+                   LEVEL 3
+                   <% } %>
+                  | NOTICE 
+            </nav>
+            <!-- <div class="clear"></div> -->
+            <nav id="main_menu">
+                <ul>
+                    <li ><a href="board_list.jsp">자유 게시판</a></li>
+                    <li><a href="#">기타 연주</a></li>
+                    <li><a href="#">공동 구매</a></li>
+                    <li><a href="#">연주회 안내</a></li>
+                    <li><a href="#">회원 게시판</a></li>
+                </ul>
+            </nav>
+        </header>
+    
+        <aside>
+        <%if(sessionId == null){ %>
+            <article id="login_box"><!-- 로그인 박스 시작 -->
+                <img id="login_title" src="images/ttl_login.png" alt="">
+                <div id="input_button">
+                    <form>
+                        <ul id="login_input">
+                            <li><input type="text"></li>
+                            <li><input type="password"></li>
+                        </ul>
+                        <input id="login_btn" type="image" src="images/btn_login.gif">
+                    </form>
+                </div>
+                <div class="clear"></div>
+                <div id="join_search">
+                    <img src="images/btn_join.gif" alt="">
+                    <img src="images/btn_search.gif">
+                </div>
+            </article> <!-- 로그인 박스 끝 -->
+            <% } else {%>
+             <article id="login_box"><!-- 로그인 성골한 박스 -->
+                <img id="login_title" src="images/ttl_login.png" alt="">
+                <br>
+                <%= sessionId %> 님 로그인 중
+                </article>
+                <% } %>
+            <article id="guest_box">
+                <div id="guestbook_title">
+                    <img src="images/ttl_memo.gif" alt="">
+                    </div>
+
+                    <ul id="guestbook">
+                        <li>안녕하세요!</li>
+                        <li>안녕하세요!</li>
+                        <li>안녕하세요!</li>
+                        <li>안녕하세요!</li>
+                    </ul>
+               
+            </article>
+        </aside>
+        <main>
+            <img src="images/main_img.png" alt="">
+            <section id="notice_free_youtube">
+                <article id="notice">
+                    <div class="latest_title">
+                        <img class="latest_img" src="images/latest1.gif" alt="">
+                        <img class="more" src="images/more.gif" alt="">
+                        <div class="clear"></div>
+                    </div>
+                    
+                    <div class="latest_content">
+                        <img class="pen_image" src="images/book_pen.gif" alt="">
+                        <ul class="latest_list">
+                            <li>
+                                <div class="subject">루바토 개편과 사이트 이용...</div>
+                                <div class="data">2025-07-15</div>
+                            </li>
+                            <li>
+                                <div class="subject">루바토 개편과 사이트 이용...</div>
+                                <div class="data">2025-07-15</div>
+                            </li>
+                            <li>
+                                <div class="subject">루바토 개편과 사이트 이용...</div>
+                                <div class="data">2025-07-15</div>
+                            </li>
+                            <li>
+                                <div class="subject">루바토 개편과 사이트 이용...</div>
+                                <div class="data">2025-07-15</div>
+                            </li>
+                            
+                        </ul>
+                    </div>
+
+                </article>
+                <article id="free">
+                    <div class="latest_title">
+                        <img class="latest_img" src="images/latest2.gif" alt="">
+                        <a href="board_list.jsp"><img class="more" src="images/more.gif" alt=""></a>
+                        <div class="clear"></div>
+                    </div>
+                    
+                    <div class="latest_content">
+                        <img class="pen_image" src="images/book_pen.gif" alt="">
+                        <ul class="latest_list">
+                            <li>
+                                <a href="board_view.jsp"><div class="subject">까스통님의 선물인 보드카...</div></a>
+                                <div class="data">2025-07-15</div>
+                            </li>
+                            <li>
+                               <a href="board_view.jsp"><div class="subject">까스통님의 선물인 보드카...</div></a>
+                                <div class="data">2025-07-15</div>
+                            </li>
+                            <li>
+                               <a href="board_view.jsp"><div class="subject">까스통님의 선물인 보드카...</div></a>
+                                <div class="data">2025-07-15</div>
+                            </li>
+                            <li>
+                               <a href="board_view.jsp"><div class="subject">까스통님의 선물인 보드카...</div></a>
+                                <div class="data">2025-07-15</div>
+                            </li>
+                            
+                        </ul>
+                    </div>
+                    
+                </article>
+                <article id="youtube">
+                    <img class="latest_img" src="images/latest3.gif" alt="">
+                    <img class="more" src="images/more.gif" alt="">
+                    <div class="clear"></div>
+                    <img id="bach" src="images/bach.jpg" alt="">
+                </article>
+
+
+            </section>
+            <section id="gallery">
+                <article>
+                    <img class="latest_img" src="images/latest4.gif" alt="">
+                     <div class="clear"></div>
+                    <div id="gallery_box">
+                        <div id="gallery_list">
+                            <ul class="items">
+                                <li><img src="images/img1.jpg"  alt=""></li>
+                                <li>기타 페스티벌 4중주</li>
+                            </ul>
+                
+                            <ul class="items">
+                                <li><img src="images/img1.jpg" alt=""></li>
+                                <li>기타 페스티벌 4중주</li>
+                            </ul>
+                            <ul class="items">
+                                <li><img src="images/img1.jpg" alt=""></li>
+                                <li>기타 페스티벌 4중주</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+        </main>
+        <div class="clear"></div>
+        <footer>
+            <img id="footer_logo" src="images/footer_logo.gif" alt="">
+            <div id="footer_address">
+            <ul>
+                <li>서울시 강남구 삼성동 1234 우 : 123-1234</li>
+                <li>TEL : 031-123-1234 EMAIL : email@domain.com</li>
+                <li>COPYRIGHT &copy; 루바토 ALL RIGHTS RESERVED </li>
+            </ul>
+            </div>
+            <div id="footer_sns">
+            <ul>
+                <li><img src="images/facebook.gif" alt=""></li>
+                <li><img src="images/blog.gif" alt=""></li>
+                <li><img src="images/twitter.gif" alt=""></li>
+            </ul>
+            </div>
+        </footer>
+    </div>
+        
+</body>
+</html>

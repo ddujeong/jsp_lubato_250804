@@ -1,0 +1,123 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>클래식 기타 커뮤니티</title>
+    <link rel="stylesheet" type="text/css" href="css/header.css">
+    <!-- <link rel="stylesheet" type="text/css" href="css/main.css"> -->
+    <link rel="stylesheet" type="text/css" href="css/footer.css">
+    <link rel="stylesheet" type="text/css" href="css/common.css">
+    <link rel="stylesheet" type="text/css" href="css/board_list_aside.css">
+    <link rel="stylesheet" type="text/css" href="css/board_view.css">
+    <!-- <link rel="stylesheet" type="text/css" href="css/board_list_main.css"> -->
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <a href="index.jsp"><img id="logo" src="images/logo.png" alt=""></a>
+            <nav id=top_menu>
+                 HOME | LOGIN | JOIN | NOTICE 
+            </nav>
+            <!-- <div class="clear"></div> -->
+            <nav id="main_menu">
+                <ul>
+                    <li ><a href="board_list.jsp">자유 게시판</a></li>
+                    <li><a href="#">기타 연주</a></li>
+                    <li><a href="#">공동 구매</a></li>
+                    <li><a href="#">연주회 안내</a></li>
+                    <li><a href="#">회원 게시판</a></li>
+                </ul>
+            </nav>
+        </header>
+    
+        <aside>
+            <article id="login_box"> <!--로그인 박스-->
+                <img id="login_title" src="images/ttl_login.png" alt="">
+                <div id="input_button">
+                    <form>
+                        <ul id="login_input">
+                            <li><input type="text"></li>
+                            <li><input type="password"></li>
+                        </ul>
+                        <input id="login_btn" type="image" src="images/btn_login.gif">
+                    </form>
+                </div>
+                <div class="clear"></div>
+                <div id="join_search">
+                    <img src="images/btn_join.gif" alt="">
+                    <img src="images/btn_search.gif">
+                </div>
+            </article><!--로그인박스 끝-->
+            <nav id="sub_menu">
+                    <ul>
+                        <li><a href="board_list.jsp">+ 자유 게시판</a></li>
+                        <li><a href="#">+ 방명록</a></li>
+                        <li><a href="#">+ 공지사항</a></li>
+                        <li><a href="#">+ 등업 요청</a></li>
+                        <li><a href="#">+ 포토갤러리</a></li>
+                    </ul>
+            </nav>
+            <article id="sub_banner">
+                <ul>
+                    <li><img src="images/banner1.png" alt=""></li>
+                    <li><img src="images/banner2.png" alt=""></li>
+                    <li><img src="images/banner3.png" alt=""></li>
+                </ul>
+
+            </article>
+           
+        </aside>
+        <main>
+             <img src="images/comm.gif" alt="">
+             <h2 id="board_title">자유 게시판</h2>
+             <div id="view_title_box">
+                <span>까스통님의 선물인 보드카가 정말 독하네요!!!</span>
+                <span id="info">루바토 | 조회 : 15 | 2025-07-15 (09:20)</span>
+
+             </div>
+             <div id="view_content">
+                까스통님 고맙습니다.<br>
+                까스통님 고맙습니다.<br>
+                까스통님 고맙습니다.<br>
+                까스통님 고맙습니다.<br>
+                까스통님 고맙습니다.<br>
+             </div>
+             <div id="comment_box">
+                <img id="title_comment" src="images/title_comment.gif" alt="">
+                <textarea name="" id=""></textarea>
+                <img id="ok_ripple" src="images/ok_ripple.gif" alt="">
+                
+             </div>
+             <div class="clear"></div>
+             <div id="buttons">
+                <a href="#"><img src="images/delete.png" alt=""></a>
+                <a href="board_list.jsp"><img src="images/list.png" alt=""></a>
+                <a href="board_write.jsp"><img src="images/write.png" alt=""></a>
+             </div>
+            
+        </main>
+        <div class="clear"></div>
+        <footer>
+            <img id="footer_logo" src="images/footer_logo.gif" alt="">
+            <div id="footer_address">
+            <ul>
+                <li>서울시 강남구 삼성동 1234 우 : 123-1234</li>
+                <li>TEL : 031-123-1234 EMAIL : email@domain.com</li>
+                <li>COPYRIGHT &copy; 루바토 ALL RIGHTS RESERVED </li>
+            </ul>
+            </div>
+            <div id="footer_sns">
+            <ul>
+                <li><img src="images/facebook.gif" alt=""></li>
+                <li><img src="images/blog.gif" alt=""></li>
+                <li><img src="images/twitter.gif" alt=""></li>
+            </ul>
+            </div>
+        </footer>
+    </div>
+        
+</body>
+</html>
